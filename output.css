@@ -362,9 +362,6 @@
   .max-w-xl {
     max-width: var(--container-xl);
   }
-  .min-w-full {
-    min-width: 100%;
-  }
   .flex-shrink {
     flex-shrink: 1;
   }
