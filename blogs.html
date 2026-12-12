@@ -19,12 +19,20 @@
   <header>
     <nav class="flex justify-between items-center p-8 gap-5">
       <h1 class="text-4xl font-bold">Blogs</h1>
-      <div id="input" class="border w-full max-w-full p-4 rounded-full">
+      <div id="input" class="border w-full max-w-full p-4 rounded-full flex justify-center items-center">
         <i class="fa-solid fa-magnifying-glass"></i>
-        <input type="text" class="focus:outline-none px-2" placeholder="Search Blogs">
+        <input type="text" class="focus:outline-none px-2 w-full" placeholder="Search Blogs">
       </div>
     </nav>
   </header>
+
+  <main class="grid grid-cols-4 max-h-100 p-8 gap-5  h-screen max-w-11/12 mx-auto">
+      <div class="flex justify-center items-center flex-col gap-8 max-w-80 bg-gray-700 text-white p-4 *:tracking-tight rounded-lg">
+        <img class="rounded-t-lg" src="./blogImages/JavaScript Variables and Data Types.png" alt="">
+        <h3 class="text-xl font-bold">Javascript Variables and DataTypes</h3>
+        <button class="bg-gray-400 hover:scale-x-105 cursor-pointer text-black font-bold  min-w-3/6 py-2 rounded-2xl">Read</button>
+      </div>  
+  </main>
 </body>
 
 </html>
